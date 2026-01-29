@@ -1,16 +1,16 @@
 # ACTA SESIÓN 1 
 
-29/01/2025 
+## 29/01/2025 
 
-Alejandro Alonso Bayón 
+* Alejandro Alonso Bayón 
 
-Antonio Postigo De Diego 
+* Antonio Postigo De Diego 
 
-Guillermo Gil Naves 
+* Guillermo Gil Naves 
 
-Pedro Díaz González 
+* Pedro Díaz González 
 
-Ignacio Torre Suárez 
+* Ignacio Torre Suárez 
 
 Hemos establecido vías de comunicación mediante Whatsapp para poder estar en contacto y poder empezar a discutir las cosas. 
 
