@@ -10,7 +10,7 @@ Acta tomada el **01/01/1980**.
 | **NO**  | **Antonio** Postigo de Diego | UO265373  | [tonipdd](https://github.com/tonipdd) |
 | **SÍ**  | **Guillermo** Gil Naves | UO300475 | [UO300475](https://github.com/UO300475) |
 | **NO** | **Ignacio** Torre Suárez | UO245469 | [NachoTS](https://github.com/NachoTS) |
-| **SÍ** | **Pedro** Díaz González |   |   |
+| **SÍ** | **Pedro** Díaz González | UO294790 | [Gedepe](https://github.com/Gedepe) |
 
 ## Reparto de trabajo
 
