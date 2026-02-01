@@ -8,7 +8,7 @@ Acta tomada el **01/01/1980**.
 |---|---|---|---|
 | **SÍ** | **Alejandro** Aloso Bayón | UO300216 | [alonsobayonalejandro-ctrl](https://github.com/alonsobayonalejandro-ctrl) |
 | **NO**  | **Antonio** Postigo de Diego | UO265373  | [tonipdd](https://github.com/tonipdd) |
-| **SÍ**  | **Guillermo** Gil Naves | UO300475 | |
+| **SÍ**  | **Guillermo** Gil Naves | UO300475 | [UO300475](https://github.com/UO300475) |
 | **NO** | **Ignacio** Torre Suárez | UO245469 | [NachoTS](https://github.com/NachoTS) |
 | **SÍ** | **Pedro** Díaz González |   |   |
 
