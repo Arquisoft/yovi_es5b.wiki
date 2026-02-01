@@ -8,4 +8,4 @@ Wiki del grupo **yovi_es5b**.
 | **Antonio** Postigo de Diego | UO265373  | [tonipdd](https://github.com/tonipdd) |
 | **Guillermo** Gil Naves | UO300475 | [UO300475](https://github.com/UO300475) |
 | **Ignacio** Torre Suárez | UO245469 | [NachoTS](https://github.com/NachoTS) |
-| **Pedro** Díaz González |   |   |
+| **Pedro** Díaz González | UO294790 | [Gedepe](https://github.com/Gedepe) |
