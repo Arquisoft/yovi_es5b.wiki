@@ -29,16 +29,16 @@ Acta tomada el **19/02/2026**.
 
 | Tarea  | Enlaces  | Asignados  |
 |--------|----------|------------|
-| Crear backend de base de datos | [#24](https://github.com/Arquisoft/yovi_es5b/issues/24) | Ignacio |
+| Crear Base de Datos | [#37](https://github.com/Arquisoft/yovi_es5b/issues/37) | Pedro, Guille, Bayon |
 | Crear fronted de registro de usuarios en webapp | [#25](https://github.com/Arquisoft/yovi_es5b/issues/25) | Ignacio, Guille |
-| Crear interfaz del juego | [#49](https://github.com/Arquisoft/yovi_es5b/issues/49) |  |
-| Interfaz funcional del juego | [#50](https://github.com/Arquisoft/yovi_es5b/issues/50) |  |
-| Crear formularios de registro e inicio de sesión | [#51](https://github.com/Arquisoft/yovi_es5b/issues/51) |  |
-|  | []() |  |
-|  | []() |  |
-|  | []() |  |
-|  | []() |  |
-|  | []() |  |
+| Crear interfaz del juego | [#49](https://github.com/Arquisoft/yovi_es5b/issues/49) | Guille |
+| Interfaz funcional del juego | [#50](https://github.com/Arquisoft/yovi_es5b/issues/50) | Antonio, Ignacio |
+| Crear formularios de registro e inicio de sesión | [#51](https://github.com/Arquisoft/yovi_es5b/issues/51) | Bayon |
+| Conexión de formularios con base de datos | [#52](https://github.com/Arquisoft/yovi_es5b/issues/52) | Bayon  |
+| Partida jugable con bot aleatorio | [#53](https://github.com/Arquisoft/yovi_es5b/issues/53) | Antonio, Nacho |
+| Registrar histórico de partidas jugadas | [#54](https://github.com/Arquisoft/yovi_es5b/issues/54) | ... |
+| Crear menú de estadísticas | [#55](https://github.com/Arquisoft/yovi_es5b/issues/55) | ... |
+| Permitir jugar partida jugador vs jugador | [#56](https://github.com/Arquisoft/yovi_es5b/issues/56) | ... |
 
 ## Decisiones tomadas
 
