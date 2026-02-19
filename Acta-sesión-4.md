@@ -31,6 +31,14 @@ Acta tomada el **19/02/2026**.
 |--------|----------|------------|
 | Crear backend de base de datos | [#24](https://github.com/Arquisoft/yovi_es5b/issues/24) | Ignacio |
 | Crear fronted de registro de usuarios en webapp | [#25](https://github.com/Arquisoft/yovi_es5b/issues/25) | Ignacio, Guille |
+| Crear interfaz del juego | [#49](https://github.com/Arquisoft/yovi_es5b/issues/49) |  |
+| Interfaz funcional del juego | [#50](https://github.com/Arquisoft/yovi_es5b/issues/50) |  |
+| Crear formularios de registro e inicio de sesión | [#51](https://github.com/Arquisoft/yovi_es5b/issues/51) |  |
+|  | []() |  |
+|  | []() |  |
+|  | []() |  |
+|  | []() |  |
+|  | []() |  |
 
 ## Decisiones tomadas
 
