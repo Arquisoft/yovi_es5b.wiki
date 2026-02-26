@@ -32,3 +32,4 @@ Acta tomada el **26/02/2026**.
 | Interfaz funcional del juego | [#50](https://github.com/Arquisoft/yovi_es5b/issues/50) | Guille | Completada |
 | Conexión de formularios con base de datos | [#52](https://github.com/Arquisoft/yovi_es5b/issues/52) | Bayón, Pedro | En progreso |
 | Partida jugable con bot aleatorio | [#53](https://github.com/Arquisoft/yovi_es5b/issues/53) | Guille | Completada |
+| Revisar crear base de datos | [#59](https://github.com/Arquisoft/yovi_es5b/pull/59/commits) | Nacho| Completada |
