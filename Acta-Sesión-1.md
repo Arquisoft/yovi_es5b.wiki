@@ -1,23 +1,27 @@
-# ACTA SESIÓN 1 
+# Acta sesión 01 [Yovi_es5b]
 
-## 29/01/2025 
+Acta tomada el **29/01/2025**.
 
-* Alejandro Alonso Bayón 
+## Participantes
 
-* Antonio Postigo De Diego 
+| Asiste  | Nombre  | UO  | Usuario Github  |
+|---|---|---|---|
+| **SÍ** | **Alejandro** Aloso Bayón | UO300216 | [alonsobayonalejandro-ctrl](https://github.com/alonsobayonalejandro-ctrl) |
+| **SÍ**  | **Antonio** Postigo de Diego | UO265373  | [tonipdd](https://github.com/tonipdd) |
+| **SÍ**  | **Guillermo** Gil Naves | UO300475 | [UO300475](https://github.com/UO300475) |
+| **SÍ** | **Ignacio** Torre Suárez | UO245469 | [NachoTS](https://github.com/NachoTS) |
+| **SÍ** | **Pedro** Díaz González | UO294790 | [Gedepe](https://github.com/Gedepe) |
 
-* Guillermo Gil Naves 
+## Reparto de trabajo
 
-* Pedro Díaz González 
+| Tarea  | Enlaces  | Asignados  |
+|--------|--------|------------|
+| Analizar motor de juego en Rust  | [#1](https://github.com/Arquisoft/yovi_es5b/issues/1) | Antonio, Ignacio |
+| Analizar backend de usuarios  | [#2](https://github.com/Arquisoft/yovi_es5b/issues/2) | Guillermo  |
+| Analizar frontend de la aplicación  | [#3](https://github.com/Arquisoft/yovi_es5b/issues/3) | Pedro |
+| Investigar reglas del juego Y | [#4](https://github.com/Arquisoft/yovi_es5b/issues/4) | Todos |
+| Decidir qué sistema gestor de base de datos utilizar | [#5](https://github.com/Arquisoft/yovi_es5b/issues/5) | Alejandro, Ignacio |
 
-* Ignacio Torre Suárez 
+## Decisiones tomadas
 
-Hemos establecido vías de comunicación mediante Whatsapp para poder estar en contacto y poder empezar a discutir las cosas. 
-
-Hemos decidido llegar a la siguiente sesión teniendo ya hablado como vamos a hacer la base de datos. [#5](https://github.com/Arquisoft/yovi_es5b/issues/5)
-
-Vamos a intentar ver todos cómo funciona el juego. [#4](https://github.com/Arquisoft/yovi_es5b/issues/4)
-
-Investigar cómo funciona el motor elaborado en rust y empezar a entender por encima cómo funciona el lenguaje [#1](https://github.com/Arquisoft/yovi_es5b/issues/1)
-
-Investigar el backend de usuarios, ver lo que hay hecho e intentar familiarizarnos con el lenguaje. [#2](https://github.com/Arquisoft/yovi_es5b/issues/2) [#3](https://github.com/Arquisoft/yovi_es5b/issues/3)
+- Se establece Whatsapp como herramienta de comunicación.
