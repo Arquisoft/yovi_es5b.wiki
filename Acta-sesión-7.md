@@ -24,6 +24,7 @@ Acta tomada el **12/03/2026**.
 | Crear interfaz del menu | [#112](https://github.com/Arquisoft/yovi_es5b/issues/112) | Bayon
 | Revisar bugs de las APIs | [#113](https://github.com/Arquisoft/yovi_es5b/issues/113) | Ignacio
 | Revisar quality gate de SonarQube | [#114](https://github.com/Arquisoft/yovi_es5b/issues/114) | Pedro
+| Arreglar error de seguridad de la URL | [#94](https://github.com/Arquisoft/yovi_es5b/issues/94) | Ignacio
 
 
 ## Revisión de tareas anteriores
