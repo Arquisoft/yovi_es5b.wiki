@@ -6,3 +6,5 @@
 Finalmente, entrar en [http://localhost:5173/](http://localhost:5173/).
 
 **NOTA**: recordar ejecutar **npm install** en `users` y `webapp` por si hay alguna dependencia nueva pendiente de instalar.
+
+**NOTA**: como arreglo temporal para que arranque la base de datos en local, cambiar en `users/config/db.js`, línea 7, el valor de la IP por `127.0.0.1`. **No subir este cambio a master**.
