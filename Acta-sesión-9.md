@@ -49,4 +49,4 @@ Acta tomada el **26/03/2026**.
 # Decisiones tomadas
 
 - Cambio en la metodología de trabajo: Pasamos a TDD (Test Driven Design)
-- Se actualiza el esquema de la base de datos: 
+- Se actualiza el esquema de la base de datos: <img width="1183" height="548" alt="bd" src="https://github.com/user-attachments/assets/ea8a4c42-a55f-4a6d-887f-e2576301a36f" />
