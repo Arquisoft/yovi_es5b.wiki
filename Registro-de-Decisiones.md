@@ -19,3 +19,5 @@ Decidimos gestionar el proyecto usando ramas para el control de versiones, separ
 Se asignarán roles específicos a cada miembro del equipo, como desarrolladores frontend, backend y de motor de juego, para asegurar que cada área del proyecto esté bien cubierta.
 
 Tambien usaremos Discord o Teams para la comunicación en tiempo real y la coordinación de actividades diarias.
+
+Seguiremos la arquitectura Test Driven Design.
