@@ -21,6 +21,7 @@ Acta tomada el **26/03/2026**.
 | Implementar nuevo comportamiento del bot | [#61](https://github.com/Arquisoft/yovi_es5b/issues/61) | Pedro |
 | Implementar test de aceptación juego | [#119](https://github.com/Arquisoft/yovi_es5b/issues/119) | Ignacio |
 | Añadir datos OpenAPI para los endpoints de estadísticas | [#138](https://github.com/Arquisoft/yovi_es5b/issues/138) | Ignacio |
+| Refinar Estilo.css | [128](https://github.com/Arquisoft/yovi_es5b/issues/128) | Alejandro |
 
 
 ## Revisión de tareas anteriores
