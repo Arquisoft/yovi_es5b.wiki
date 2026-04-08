@@ -17,7 +17,7 @@
 
 ### Tercer usuario:
 
-* ```
+* A diferencia del resto de usuarios, este último ha sabido desenvolverse con total destreza por toda la aplicación. Entendió que debía regitrarse sin problemas, leyó las reglas del funcionamiento de selección de bot y tablero y entendió a la primera como usarlos, y nada más entrar al juego vio las reglas, las leyó y pudo jugar entendiendo el funcionamiento de Y a la perfección.
 
 ## Cambios de las pruebas:
 
