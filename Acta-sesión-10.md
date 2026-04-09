@@ -28,10 +28,7 @@ Acta tomada el **09/04/2026**.
 
 | Tarea  | Enlaces  | Asignados  | Estado |
 |--------|--------|------------|--------|
-| Registrar histórico de partidas jugadas | [#54](https://github.com/Arquisoft/yovi_es5b/issues/54) | Antonio | En progreso
-| Implementar nuevo comportamiento del bot | [#61](https://github.com/Arquisoft/yovi_es5b/issues/61) | Pedro | En progreso
-| Implementar el tamaño de tablero variable | [#63](https://github.com/Arquisoft/yovi_es5b/issues/63) | Guille | En revisión
-| Crear interfaz del historico de partidas | [#55](https://github.com/Arquisoft/yovi_es5b/issues/55) | Alejandro | En revisión
+|Refinar Estilo.css | [#128](https://github.com/Arquisoft/yovi_es5b/issues/128) | Bayón y Nacho| En progreso
 | Añadir instrucciones | [#156](https://github.com/Arquisoft/yovi_es5b/issues/156) | Bayon| Completada
 |Añadir dificultades para diferentes estrategias de los bots | [#146](https://github.com/Arquisoft/yovi_es5b/issues/146) | Pedro| Completada
 | Implementar tests e2e | [#145](https://github.com/Arquisoft/yovi_es5b/issues/145) | Ignacio | Completada
