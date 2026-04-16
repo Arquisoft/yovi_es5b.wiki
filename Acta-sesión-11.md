@@ -21,6 +21,8 @@ Acta tomada el **16/04/2026**.
 | Añadir campo de repetir contraseña a formulario de sesión  | [#181](https://github.com/Arquisoft/yovi_es5b/issues/181) | Bayón |
 | Añadir leaderboard  | [#153](https://github.com/Arquisoft/yovi_es5b/issues/153) | Antonio |
 | Crear más bots y estrategias  | [#171](https://github.com/Arquisoft/yovi_es5b/issues/171) | Ignacio|
+| Incluir prueba de usabilidad en la documentación  | [#185](https://github.com/Arquisoft/yovi_es5b/issues/185) | Bayón|
+| Poner pruebas de carga en documentación  | [#186](https://github.com/Arquisoft/yovi_es5b/issues/186) | Antonio|
 
 
 ## Revisión de tareas anteriores
