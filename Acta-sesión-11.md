@@ -20,6 +20,7 @@ Acta tomada el **16/04/2026**.
 | Coordinar desplegable de dificultad  | [#184](https://github.com/Arquisoft/yovi_es5b/issues/184) | Ignacio |
 | Añadir campo de repetir contraseña a formulario de sesión  | [#181](https://github.com/Arquisoft/yovi_es5b/issues/181) | Bayón |
 | Añadir leaderboard  | [#153](https://github.com/Arquisoft/yovi_es5b/issues/153) | Antonio |
+| Crear más bots y estrategias  | [#171](https://github.com/Arquisoft/yovi_es5b/issues/171) | Ignacio|
 
 
 ## Revisión de tareas anteriores
@@ -32,4 +33,5 @@ Acta tomada el **16/04/2026**.
 | Refinar Estilo.css | [#128](https://github.com/Arquisoft/yovi_es5b/issues/128) | Bayón y Nacho | En progreso |
 | Arreglar bridgebot | [#172](https://github.com/Arquisoft/yovi_es5b/issues/172) | Pedro | En revisión |
 | Internacionalización | [#174](https://github.com/Arquisoft/yovi_es5b/issues/174) | Pedro | En progreso |
+| Arreglar bug interfaz vs. cli| [#177](https://github.com/Arquisoft/yovi_es5b/issues/177) | Pedro | En progreso |
 | Arreglar bug interfaz vs. cli| [#177](https://github.com/Arquisoft/yovi_es5b/issues/177) | Pedro | En progreso |
