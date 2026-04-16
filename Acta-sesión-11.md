@@ -33,5 +33,4 @@ Acta tomada el **16/04/2026**.
 | Refinar Estilo.css | [#128](https://github.com/Arquisoft/yovi_es5b/issues/128) | Bayón y Nacho | En progreso |
 | Arreglar bridgebot | [#172](https://github.com/Arquisoft/yovi_es5b/issues/172) | Pedro | En revisión |
 | Internacionalización | [#174](https://github.com/Arquisoft/yovi_es5b/issues/174) | Pedro | En progreso |
-| Arreglar bug interfaz vs. cli| [#177](https://github.com/Arquisoft/yovi_es5b/issues/177) | Pedro | En progreso |
-| Arreglar bug interfaz vs. cli| [#177](https://github.com/Arquisoft/yovi_es5b/issues/177) | Pedro | En progreso |
+| Arreglar bug interfaz vs. cli| [#177](https://github.com/Arquisoft/yovi_es5b/issues/177) | Guille| En revisión |
