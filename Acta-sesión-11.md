@@ -19,6 +19,7 @@ Acta tomada el **16/04/2026**.
 | Implementar Grafana y Prometheus  | [#183](https://github.com/Arquisoft/yovi_es5b/issues/183) | Pedro, Guille |
 | Coordinar desplegable de dificultad  | [#184](https://github.com/Arquisoft/yovi_es5b/issues/184) | Ignacio |
 | Añadir campo de repetir contraseña a formulario de sesión  | [#181](https://github.com/Arquisoft/yovi_es5b/issues/181) | Bayón |
+| Añadir leaderboard  | [#153](https://github.com/Arquisoft/yovi_es5b/issues/153) | Antonio |
 
 
 ## Revisión de tareas anteriores
