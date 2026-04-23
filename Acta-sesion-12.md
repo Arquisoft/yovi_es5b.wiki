@@ -25,6 +25,7 @@ Acta tomada el **23/04/2026**.
 | Hacer presentacion | [#204](https://github.com/Arquisoft/yovi_es5b/issues/204) | Todos |
 | Hacer demo | [#205](https://github.com/Arquisoft/yovi_es5b/issues/205) | Todos |
 | Refinar Estilo.css | [#128](https://github.com/Arquisoft/yovi_es5b/issues/128) | Todos |
+| Hacer pruebas de seguridad | [#206](https://github.com/Arquisoft/yovi_es5b/issues/206) | Antonio |
 
 
 ## Revisión de tareas anteriores
