@@ -2,7 +2,6 @@
 
 ## Información General
 * **[Home](https://github.com/Arquisoft/yovi_es5b/wiki)**
-* **[Registro de Decisiones (ADR)](https://github.com/Arquisoft/yovi_es5b/wiki/Registro-de-Decisiones)**
 
 ---
 
