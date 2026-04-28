@@ -32,7 +32,7 @@
 
 ---
 
-## Análisis y Calidad
+## Pruebas
 * **[Pruebas de Carga](https://github.com/Arquisoft/yovi_es5b/wiki/Pruebas-de-carga)**
 * **[Pruebas de Usabilidad](https://github.com/Arquisoft/yovi_es5b/wiki/Pruebas-de-Usabilidad)**
 
