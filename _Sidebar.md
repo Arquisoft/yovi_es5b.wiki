@@ -32,12 +32,6 @@
 
 ---
 
-## Pruebas
-* **[Pruebas de Carga](https://github.com/Arquisoft/yovi_es5b/wiki/Pruebas-de-carga)**
-* **[Pruebas de Usabilidad](https://github.com/Arquisoft/yovi_es5b/wiki/Pruebas-de-Usabilidad)**
-
----
-
 ## Funcionalidad de bots
 * **[Bot Random (Fácil)](https://github.com/Arquisoft/yovi_es5b/wiki/Bot-Random)**
 * **[Bot Espejo (Fácil)](https://github.com/Arquisoft/yovi_es5b/wiki/Bot-Espejo)**
