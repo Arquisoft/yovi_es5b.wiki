@@ -18,3 +18,15 @@ Para ello, ejecutar:
 ```
 docker compuse up --build -d
 ```
+
+## Acceder a la aplicación:
+
+Una vez ejecutada, la aplicación puede accederse mediante las siguientes URL:
+
+- Aplicación web: [http://localhost](http://localhost)
+- API users: [http://localhost:3000](http://localhost:3000)
+- API gamey: [http://localhost:4000](http://localhost:4000)
+- Documentación OpenAPI: [http://localhost:3000/api-docs](http://localhost:3000/api-docs)
+
+Nótese que si se lanza de forma manual, la aplicación se desplegará en el puerto **5173** en vez de en el **80**.
+
