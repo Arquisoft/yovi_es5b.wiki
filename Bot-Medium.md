@@ -10,7 +10,7 @@ Bot orientado a **crecer desde el centro** hacia las tres paredes del tablero tr
 ---
 
 ### **Estrategia:**
-1. Coloca la primera ficha lo mas centrica posible
-2. Avanza hacia una de las 3 paredes y no para hasta tocarla
-3. Cuando toca una, vuelve al centro y avanza a las restantes
-4. Si no tiene posibilidad de tocar la pared con las fichas que tiene, elige una que si pueda (aunque no sea continua a las tuyas)
+1. Coloca la **primera** ficha lo mas **centrica **posible
+2. **Avanza **hacia una de las 3 paredes y **no para hasta tocarla**
+3. Cuando toca una, **vuelve al centro** y **avanza a las restantes**
+4. Si **no tiene posibilidad de tocar la pared** con las fichas que tiene, **elige una que si pueda** (aunque **no** sea **continua** a las tuyas)
