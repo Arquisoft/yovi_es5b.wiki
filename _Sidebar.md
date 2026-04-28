@@ -39,9 +39,9 @@
 ---
 
 ## Funcionalidad de bots
-* **[Bot Random (Fácil)](https://github.com/Arquisoft/yovi_es5b/wiki/Pruebas-de-carga)**
-* **[Bot Espejo (Fácil)](https://github.com/Arquisoft/yovi_es5b/wiki/Pruebas-de-Usabilidad)**
-* **[Bot Lapa (Medio)](https://github.com/Arquisoft/yovi_es5b/wiki/Pruebas-de-Usabilidad)**
-* **[Bot Medium (Medio)](https://github.com/Arquisoft/yovi_es5b/wiki/Pruebas-de-Usabilidad)**
-* **[Bot Puentes Flexibles (Difícil)](https://github.com/Arquisoft/yovi_es5b/wiki/Pruebas-de-Usabilidad)**
-* **[Bot Puentes (Difícil)](https://github.com/Arquisoft/yovi_es5b/wiki/Pruebas-de-Usabilidad)**
+* **[Bot Random (Fácil)](https://github.com/Arquisoft/yovi_es5b/wiki/Bot-Random)**
+* **[Bot Espejo (Fácil)](https://github.com/Arquisoft/yovi_es5b/wiki/Bot-Espejo)**
+* **[Bot Lapa (Medio)](https://github.com/Arquisoft/yovi_es5b/wiki/Bot-Lapa)**
+* **[Bot Medium (Medio)](https://github.com/Arquisoft/yovi_es5b/wiki/Bot-Medium)**
+* **[Bot Puentes Flexibles (Difícil)](https://github.com/Arquisoft/yovi_es5b/wiki/Bot-Puente-Flexible)**
+* **[Bot Puentes (Difícil)](https://github.com/Arquisoft/yovi_es5b/wiki/Bot-Puente)**
