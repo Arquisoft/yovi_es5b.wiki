@@ -41,9 +41,5 @@ La aplicación está fragmentada en microservicios independientes para garantiza
 
 ---
 
-## Tecnologías Principales (Stack)
-
----
-
 > [!TIP]
 > Si vas a documentar una nueva reunión, recuerda utilizar la **[Plantilla de Acta](https://github.com/Arquisoft/yovi_es5b/wiki/Acta-sesión-00-(Plantilla-para-actas))** para mantener la consistencia técnica y cronológica del diario del proyecto.
