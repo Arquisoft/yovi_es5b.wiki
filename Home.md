@@ -21,7 +21,7 @@ Este proyecto consiste en el desarrollo de una aplicación de microservicios par
 
 ## Estado del Proyecto
 > [!IMPORTANT]
-> La aplicacion esta actualmente en su version Beta. Asegúrate de revisar el **Registro de Decisiones (ADR)** para entender las restricciones de la infraestructura.
+> La aplicacion esta actualmente en su versión inicial. Asegúrate de revisar el **Registro de Decisiones (ADR)** para entender las restricciones de la infraestructura.
 
 | Despliegue | Calidad (Sonar) | Cobertura |
 | :--- | :--- | :--- |
@@ -33,17 +33,11 @@ Este proyecto consiste en el desarrollo de una aplicación de microservicios par
 ## Arquitectura del Sistema
 La aplicación está fragmentada en microservicios independientes para garantizar la escalabilidad y el mantenimiento:
 
-1. **Database:**
+2. **Users:** microservicio que gestiona sesiones y estadísticas de usuarios.
 
-2. **Users:**
+3. **Gamey:** microservicio que gestiona las jugadas del juego.
 
-3. **Gamey:**
-
-4. **Webapp:**
-
-5. **Prometheus:**
-
-6. **Grafana:**
+4. **Webapp:** microservicio que muestra el frontend principal de la aplicacióm.
 
 ---
 
