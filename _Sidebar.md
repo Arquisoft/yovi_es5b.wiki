@@ -35,3 +35,13 @@
 ## Análisis y Calidad
 * **[Pruebas de Carga](https://github.com/Arquisoft/yovi_es5b/wiki/Pruebas-de-carga)**
 * **[Pruebas de Usabilidad](https://github.com/Arquisoft/yovi_es5b/wiki/Pruebas-de-Usabilidad)**
+
+---
+
+## Funcionalidad de bots
+* **[Bot Random (Fácil)](https://github.com/Arquisoft/yovi_es5b/wiki/Pruebas-de-carga)**
+* **[Bot Espejo (Fácil)](https://github.com/Arquisoft/yovi_es5b/wiki/Pruebas-de-Usabilidad)**
+* **[Bot Lapa (Medio)](https://github.com/Arquisoft/yovi_es5b/wiki/Pruebas-de-Usabilidad)**
+* **[Bot Medium (Medio)](https://github.com/Arquisoft/yovi_es5b/wiki/Pruebas-de-Usabilidad)**
+* **[Bot Puentes Flexibles (Difícil)](https://github.com/Arquisoft/yovi_es5b/wiki/Pruebas-de-Usabilidad)**
+* **[Bot Puentes (Difícil)](https://github.com/Arquisoft/yovi_es5b/wiki/Pruebas-de-Usabilidad)**
